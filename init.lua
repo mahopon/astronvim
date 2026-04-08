@@ -25,3 +25,6 @@ end
 
 require "lazy_setup"
 require "polish"
+
+vim.api.nvim_set_keymap('n', '<S-Tab>', ':bprev<CR>', { noremap = true })
+vim.api.nvim_set_keymap('n', '<Tab>', ':bnext<CR>', { noremap = true })
